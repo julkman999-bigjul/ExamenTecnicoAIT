@@ -24,7 +24,7 @@ API desarrollada en **Java 11** con **Spring Boot 2.7**, **Spring Security + JWT
 ### 1. Clonar el repositorio
 
 git clone https://github.com/julkman999-bigjul/ExamenTecnicoAIT
-cd examen
+cd ExamenTecnicoAIT
 
 ### 2. Levantar la base de datos PostgreSQL con Docker
 
